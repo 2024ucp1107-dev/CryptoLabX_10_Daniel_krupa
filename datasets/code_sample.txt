@@ -1,0 +1,33 @@
+// Python Caesar Cipher Implementation
+def encrypt_caesar(plaintext, shift):
+    """Encrypt plaintext using Caesar cipher with given shift."""
+    result = []
+    for char in plaintext:
+        if char.isalpha():
+            base = ord('A') if char.isupper() else ord('a')
+            shifted = chr((ord(char) - base + shift) % 26 + base)
+            result.append(shifted)
+        else:
+            result.append(char)
+    return ''.join(result)
+
+def decrypt_caesar(ciphertext, shift):
+    """Decrypt ciphertext using Caesar cipher with given shift."""
+    return encrypt_caesar(ciphertext, -shift)
+
+def brute_force_caesar(ciphertext):
+    """Try all possible Caesar cipher shifts."""
+    results = []
+    for shift in range(26):
+        plaintext = decrypt_caesar(ciphertext, shift)
+        results.append((shift, plaintext))
+    return results
+
+# Main program
+if __name__ == "__main__":
+    message = "The quick brown fox jumps over the lazy dog"
+    encrypted = encrypt_caesar(message, 3)
+    print(f"Original: {message}")
+    print(f"Encrypted: {encrypted}")
+    decrypted = decrypt_caesar(encrypted, 3)
+    print(f"Decrypted: {decrypted}")

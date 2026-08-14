@@ -1,0 +1,22 @@
+The Quick Brown Fox Jumps Over The Lazy Dog
+Pack My Box With Five Dozen Liquor Jugs
+How Vexingly Quick Daft Zebras Jump
+The Five Boxing Wizards Jump Quickly
+Sphinx Of Black Quartz Judge My Vow
+
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789
+
+Common English Words For Frequency Analysis:
+the and a in to of is it that for was he with on they all one are as at be by from or had have this
+if do will each which their what so up other about could them time very when come here just know take
+people into year your good some could them out now just our more than think day say she two how its our
+
+Letter Frequencies in English Text (approximate):
+E - 11.00%  A - 8.15%   R - 7.59%   I - 7.26%   O - 7.09%
+T - 6.97%   N - 6.75%   S - 6.33%   H - 6.09%   D - 4.25%
+L - 4.03%   C - 2.78%   U - 2.76%   M - 2.41%   W - 2.36%
+F - 2.23%   G - 2.02%   Y - 1.97%   P - 1.93%   B - 1.29%
+V - 0.98%   K - 0.77%   J - 0.15%   X - 0.15%   Q - 0.10%
+Z - 0.07%

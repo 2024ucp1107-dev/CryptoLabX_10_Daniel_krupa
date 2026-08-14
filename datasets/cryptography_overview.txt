@@ -1,0 +1,11 @@
+The Science of Cryptography: A Modern Overview
+
+Cryptography is the science of writing in secret codes or ciphers. The word comes from the Greek words kryptos meaning hidden and graphein meaning to write. Cryptography has been used for thousands of years to protect sensitive military, diplomatic, and commercial communications.
+
+The earliest known use of cryptography dates back to the ancient Egyptians around fifteen hundred BC, where they used hieroglyphic substitutions to encode messages. However, the most famous historical cipher is the Caesar cipher, used by Julius Caesar around fifty BC. The Caesar cipher works by shifting each letter in the plaintext by a fixed number of positions in the alphabet.
+
+Modern cryptography is fundamentally different from historical ciphers. It relies on mathematical algorithms and the laws of complexity theory to provide security. There are two main types of cryptography: symmetric key cryptography and asymmetric key cryptography. In symmetric key cryptography, both the sender and receiver use the same key to encrypt and decrypt messages. In asymmetric key cryptography, also known as public key cryptography, two different but mathematically related keys are used.
+
+Symmetric algorithms like the Advanced Encryption Standard (AES) are very fast and are used to encrypt large amounts of data. Asymmetric algorithms like RSA are slower but allow for secure communication between parties who have never met and thus could never have shared a secret key in advance.
+
+The field of cryptanalysis, which is the study of breaking ciphers, has also evolved significantly. Modern cryptanalysis uses statistical analysis, frequency analysis, and brute force attacks to attempt to crack encrypted messages. The security of any cryptographic system depends on the difficulty of performing successful cryptanalysis against it.
